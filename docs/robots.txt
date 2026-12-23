@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musaaedco.github.io/guide-service-website-msaad/sitemap.xml
