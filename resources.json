@@ -1,0 +1,37 @@
+{
+  "topic": "دليل الخدمة على موقع مساعد",
+  "slug": "guide-service-website-msaad",
+  "topics": [
+    "home-services",
+    "kitchen-design",
+    "insulation",
+    "maintenance-checklist",
+    "uae",
+    "rtl",
+    "hvac",
+    "saudi-arabia",
+    "dubai",
+    "github-pages",
+    "arabic",
+    "plumbing",
+    "home-maintenance",
+    "chimney-cleaning",
+    "ac-maintenance"
+  ],
+  "sections": [
+    "دليل الخدمة على موقع مساعد",
+    "المعايير التشغيلية ونطاق التنفيذ",
+    "قائمة فحص الجودة والامتثال المهني",
+    "التحديات المحلية وأساليب المعالجة الفنية",
+    "الأسئلة الشائعة حول خدمات الموقع",
+    "كيف يتم تحديد التكلفة التقديرية للخدمة؟",
+    "ما هي الضمانات المقدمة على خدمات الصيانة؟",
+    "هل تتوفر حلول متخصصة لكشف التسربات المخفية؟"
+  ],
+  "referenceUrl": "https://musaaed.com/ae/pest-control/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
